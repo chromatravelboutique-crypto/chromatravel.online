@@ -195,3 +195,7 @@ Railway auto-deploys from `main`. Local git proxy (127.0.0.1:35115) returns 403 
 git push https://<PAT>@github.com/chromatravelboutique-crypto/chromatravel.online.git <branch>
 ```
 `commit.gpgsign` must be `false` globally (`git config --global commit.gpgsign false`) — the stop hook rejects GPG-unsigned commits otherwise.
+
+## Skills instaladas e inventario
+
+Inventario de skills de marketing, redes sociales y datos (qué hace cada una, qué se descartó, costos y pendientes como el cierre de Amadeus Self-Service): `docs/INVENTARIO-SKILLS.md`. Léelo cuando el usuario pregunte por skills, marketing, redes o qué herramientas usar. Skills en `.claude/skills/` (origen y licencias en `.claude/skills/README.md`).
