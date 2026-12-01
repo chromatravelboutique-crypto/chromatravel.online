@@ -8,3 +8,7 @@
 Copiadas sin modificaciones. Son genéricas: al usarlas, respeta las reglas de marca de `CLAUDE.md` (Chroma = LGBT+ inclusivo, Fénix = lujo; `useBrand()` en toda copia por marca).
 
 Las skills de redes leen `brand-profile.md` y `voice.md`. Como este repo sirve a dos marcas, crea un perfil por marca (p. ej. `marketing/chroma/brand-profile.md` y `marketing/fenix/brand-profile.md`) e indica cuál usar al pedir contenido.
+
+| optimizing-sql-queries, implementing-data-quality-checks, masking-pii-data, designing-data-contracts | [Unknown-333/awesome-data-engineering-skills](https://github.com/Unknown-333/awesome-data-engineering-skills) @ 1a9bde3 | Apache 2.0 (ver LICENSE-unknown-333) |
+
+Nota: las skills de datos son genéricas; en este repo la BD es PostgreSQL vía Drizzle (`getDb()`/`getPool()`) y la tabla `bloqueos` es SQL crudo — respeta `CLAUDE.md`.
